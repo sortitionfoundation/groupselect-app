@@ -1,0 +1,109 @@
+{
+ "csv_summary_semicolon": "All Participants;Round 1;Round 2;Round 3;Round 4\n\"Population:\n110\n\nShares among participants (for group size of 8):\n\ndietary reqs:\n80.9% (6.7) normal\n14.5% (1.2) vegetarian\n0.9% (0.1) no fish\n0.9% (0.1) nut allergy\n0.9% (0.1) halal\n0.9% (0.1) vegan\n0.9% (0.1) fish allergy\n\ngender:\n50.0% (4.2) Woman\n49.1% (4.1) Man\n0.9% (0.1) Other\n\nage:\n28.2% (2.3) 60+\n24.5% (2.0) 45-59\n24.5% (2.0) 30-44\n22.7% (1.9) 16-29\n\neducation:\n38.2% (3.2) No Qualifications/Level 1\n35.5% (2.9) Level 2/Level 3/Apprenticeship/Other\n26.4% (2.2) Level 4 and above\n\nethnicity:\n84.5% (7.0) White\n15.5% (1.3) BAME\";\"Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 no fish\n0.1 halal\n0.1 fish allergy\n0.1 vegan\n0.1 nut allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME\";\"Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 halal\n0.1 no fish\n0.1 fish allergy\n0.1 vegan\n0.1 nut allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME\";\"Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 no fish\n0.1 halal\n0.1 vegan\n0.1 nut allergy\n0.1 fish allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME\";\"Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n8.1 normal\n1.5 vegetarian\n0.1 no fish\n0.1 fish allergy\n0.1 nut allergy\n0.1 vegan\n0.1 halal\n\ngender:\n5.0 Woman\n4.9 Man\n0.1 Other\n\nage:\n2.8 60+\n2.5 30-44\n2.5 45-59\n2.3 16-29\n\neducation:\n3.8 No Qualifications/Level 1\n3.5 Level 2/Level 3/Apprenticeship/Other\n2.6 Level 4 and above\n\nethnicity:\n8.5 White\n1.5 BAME\"\n\"Diversity:\n21.7%\n\nMeetings:\n89.9%\";\"Diversity:\n22.9%\";\"Diversity:\n20.7%\";\"Diversity:\n13.7%\";\"Diversity:\n31.5%\"\n",
+ "csv_summary_comma": "All Participants,Round 1,Round 2,Round 3,Round 4\n\"Population:\n110\n\nShares among participants (for group size of 8):\n\ndietary reqs:\n80.9% (6.7) normal\n14.5% (1.2) vegetarian\n0.9% (0.1) no fish\n0.9% (0.1) nut allergy\n0.9% (0.1) halal\n0.9% (0.1) vegan\n0.9% (0.1) fish allergy\n\ngender:\n50.0% (4.2) Woman\n49.1% (4.1) Man\n0.9% (0.1) Other\n\nage:\n28.2% (2.3) 60+\n24.5% (2.0) 45-59\n24.5% (2.0) 30-44\n22.7% (1.9) 16-29\n\neducation:\n38.2% (3.2) No Qualifications/Level 1\n35.5% (2.9) Level 2/Level 3/Apprenticeship/Other\n26.4% (2.2) Level 4 and above\n\nethnicity:\n84.5% (7.0) White\n15.5% (1.3) BAME\",\"Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 no fish\n0.1 halal\n0.1 fish allergy\n0.1 vegan\n0.1 nut allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME\",\"Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 halal\n0.1 no fish\n0.1 fish allergy\n0.1 vegan\n0.1 nut allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME\",\"Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 no fish\n0.1 halal\n0.1 vegan\n0.1 nut allergy\n0.1 fish allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME\",\"Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n8.1 normal\n1.5 vegetarian\n0.1 no fish\n0.1 fish allergy\n0.1 nut allergy\n0.1 vegan\n0.1 halal\n\ngender:\n5.0 Woman\n4.9 Man\n0.1 Other\n\nage:\n2.8 60+\n2.5 30-44\n2.5 45-59\n2.3 16-29\n\neducation:\n3.8 No Qualifications/Level 1\n3.5 Level 2/Level 3/Apprenticeship/Other\n2.6 Level 4 and above\n\nethnicity:\n8.5 White\n1.5 BAME\"\n\"Diversity:\n21.7%\n\nMeetings:\n89.9%\",\"Diversity:\n22.9%\",\"Diversity:\n20.7%\",\"Diversity:\n13.7%\",\"Diversity:\n31.5%\"\n",
+ "csv_summary_tab_apostrophe": "All Participants\tRound 1\tRound 2\tRound 3\tRound 4\n'Population:\n110\n\nShares among participants (for group size of 8):\n\ndietary reqs:\n80.9% (6.7) normal\n14.5% (1.2) vegetarian\n0.9% (0.1) no fish\n0.9% (0.1) nut allergy\n0.9% (0.1) halal\n0.9% (0.1) vegan\n0.9% (0.1) fish allergy\n\ngender:\n50.0% (4.2) Woman\n49.1% (4.1) Man\n0.9% (0.1) Other\n\nage:\n28.2% (2.3) 60+\n24.5% (2.0) 45-59\n24.5% (2.0) 30-44\n22.7% (1.9) 16-29\n\neducation:\n38.2% (3.2) No Qualifications/Level 1\n35.5% (2.9) Level 2/Level 3/Apprenticeship/Other\n26.4% (2.2) Level 4 and above\n\nethnicity:\n84.5% (7.0) White\n15.5% (1.3) BAME'\t'Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 no fish\n0.1 halal\n0.1 fish allergy\n0.1 vegan\n0.1 nut allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME'\t'Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 halal\n0.1 no fish\n0.1 fish allergy\n0.1 vegan\n0.1 nut allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME'\t'Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 no fish\n0.1 halal\n0.1 vegan\n0.1 nut allergy\n0.1 fish allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME'\t'Total size:\n110\n\nAverage over groups:\n\ndietary reqs:\n8.1 normal\n1.5 vegetarian\n0.1 no fish\n0.1 fish allergy\n0.1 nut allergy\n0.1 vegan\n0.1 halal\n\ngender:\n5.0 Woman\n4.9 Man\n0.1 Other\n\nage:\n2.8 60+\n2.5 30-44\n2.5 45-59\n2.3 16-29\n\neducation:\n3.8 No Qualifications/Level 1\n3.5 Level 2/Level 3/Apprenticeship/Other\n2.6 Level 4 and above\n\nethnicity:\n8.5 White\n1.5 BAME'\n'Diversity:\n21.7%\n\nMeetings:\n89.9%'\t'Diversity:\n22.9%'\t'Diversity:\n20.7%'\t'Diversity:\n13.7%'\t'Diversity:\n31.5%'\n",
+ "csv_allocation_semicolon": "Overall;Group 1;Group 2;Group 3;Group 4;Group 5;Group 6;Group 7;Group 8;Group 9;Group 10;Group 11;Group 12;Group 13;Group 14\n;Abner Nigel (1);Lane Hayward (2);Jayde Patterson (3);Eleanora Peterson (4);Wilson Selby (5);Caelie Abrams (6);Brooklyn Waller (7);Jemima Hall (8);Rae Hooper (9);Alannis Porter (10);Richardine Mercer (12);Ricki Courtney (54);Ronny Poindexter (49);Rebecca Taylor (18)\n;Keri Sutton (20);Jemmy Forrest (21);Kaety Woods (22);Patton Jacobs (36);Suzan Wilmer (30);Zack Woodham (26);Eddie Christopher (27);Beaumont Dickson (28);Zac Geary (29);Meriel Eccleston (24);Mia Battle (31);Krystine Brassington (32);Malcolm Bell (33);Tamia Lum (34)\n;Sawyer Snyder (48);Cleveland Hambleton (95);Garrett Powers (37);Delight Blackbourne (38);Cal Hodges (39);Nellie Denzil (40);Don Bannister (41);Lennie Myers (44);Marley Waterman (46);Kian Close (70);Korey Bone (35);Messiah Lynwood (50);Jeremiah Millard (51);Cherie Thorley (52)\n;Racquel Colt (53);Albin Albertson (14);Abe Tennyson (55);Dulcibella Elliott (57);Elmer Minett (58);Kieran Lovel (59);Dulcibella Backus (60);Lynn Madison (61);Geneva Marlow (63);Marni Shepherd (23);Messiah Huxley (66);Keegan Nye (68);Janetta Foster (69);Meadow Southgate (47)\n;Trev Foss (71);Ashleigh Whitney (72);Donald Allan (73);Hortense Platt (74);Coreen Snider (75);Elfreda Adamson (76);Chanelle Becket (77);Kilie Hunter (78);Hiram Bloxam (79);Dean Jacobson (80);Flossie Mayes (82);Ann Tennyson (83);Suzie Appleton (84);Cierra Prescott (65)\n;Page Young (86);Bertrand Whinery (87);Arthur Blakeley (88);Erma Seward (90);Gracelynn Evelyn (91);Corine Berry (92);Sanford Sherburn (93);Kalla Carver (94);Savanna Revie (64);Niles Jacobson (96);Maggie Bristol (97);Bonnie Appleby (98);Floella Drake (99);Odetta Waterman (100)\n;Cherry Penn (101);Laurel Wade (102);Ron Moors (103);Addy Caulfield (104);Ben Cooper (105);Eliott Woodcock (106);Amy Kingston (107);Corie Rake (108);Benedict Hibbert (110);Jerald Cropper (11);Orpha Fairchild (81);Belinda Elder (85);Mary AnnLeavitt (89);Dene Cox (45)\n;Theodora Strudwick (43);Jaxson Bull (67);Pip Auteberry (56);Darnell Marley (16);Lavonne Payton (19);Morty Thwaite (25);Fay Thompsett (62);Louie Roydon (13);Jaquelyn Reed (109);Jaynie Hillam (15);Adriana Wardrobe (17);Sheard Lovell (42);;\n\"Total size:\n110\n\ndietary reqs:\n6.4 normal\n1.1 vegetarian\n0.1 no fish\n0.1 halal\n0.1 fish allergy\n0.1 vegan\n0.1 nut allergy\n\ngender:\n3.9 Woman\n3.9 Man\n0.1 Other\n\nage:\n2.2 60+\n1.9 45-59\n1.9 30-44\n1.8 16-29\n\neducation:\n3.0 No Qualifications/Level 1\n2.8 Level 2/Level 3/Apprenticeship/Other\n2.1 Level 4 and above\n\nethnicity:\n6.6 White\n1.2 BAME\";\"Group size:\n8\n\ndietary reqs:\n6.0 normal\n1.0 no fish\n1.0 vegetarian\n\ngender:\n4.0 Woman\n4.0 Man\n\nage:\n3.0 60+\n2.0 30-44\n2.0 16-29\n1.0 45-59\n\neducation:\n5.0 Level 4 and above\n2.0 No Qualifications/Level 1\n1.0 Level 2/Level 3/Apprenticeship/Other\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n8.0 normal\n\ngender:\n4.0 Woman\n3.0 Man\n1.0 Other\n\nage:\n4.0 16-29\n3.0 60+\n1.0 45-59\n\neducation:\n4.0 No Qualifications/Level 1\n3.0 Level 2/Level 3/Apprenticeship/Other\n1.0 Level 4 and above\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n6.0 normal\n2.0 vegetarian\n\ngender:\n4.0 Woman\n4.0 Man\n\nage:\n3.0 45-59\n3.0 30-44\n2.0 60+\n\neducation:\n5.0 No Qualifications/Level 1\n2.0 Level 2/Level 3/Apprenticeship/Other\n1.0 Level 4 and above\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n4.0 vegetarian\n4.0 normal\n\ngender:\n4.0 Woman\n4.0 Man\n\nage:\n3.0 60+\n2.0 45-59\n2.0 30-44\n1.0 16-29\n\neducation:\n4.0 No Qualifications/Level 1\n3.0 Level 2/Level 3/Apprenticeship/Other\n1.0 Level 4 and above\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n7.0 normal\n1.0 vegetarian\n\ngender:\n4.0 Man\n4.0 Woman\n\nage:\n4.0 16-29\n2.0 45-59\n1.0 30-44\n1.0 60+\n\neducation:\n3.0 No Qualifications/Level 1\n3.0 Level 4 and above\n2.0 Level 2/Level 3/Apprenticeship/Other\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n6.0 normal\n1.0 halal\n1.0 fish allergy\n\ngender:\n4.0 Man\n4.0 Woman\n\nage:\n3.0 30-44\n3.0 45-59\n2.0 16-29\n\neducation:\n3.0 Level 4 and above\n3.0 Level 2/Level 3/Apprenticeship/Other\n2.0 No Qualifications/Level 1\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n7.0 normal\n1.0 vegan\n\ngender:\n4.0 Woman\n4.0 Man\n\nage:\n3.0 30-44\n2.0 45-59\n2.0 60+\n1.0 16-29\n\neducation:\n4.0 No Qualifications/Level 1\n3.0 Level 2/Level 3/Apprenticeship/Other\n1.0 Level 4 and above\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n7.0 normal\n1.0 vegetarian\n\ngender:\n4.0 Woman\n4.0 Man\n\nage:\n4.0 60+\n2.0 30-44\n1.0 16-29\n1.0 45-59\n\neducation:\n3.0 Level 4 and above\n3.0 No Qualifications/Level 1\n2.0 Level 2/Level 3/Apprenticeship/Other\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n8.0 normal\n\ngender:\n4.0 Man\n4.0 Woman\n\nage:\n4.0 60+\n2.0 45-59\n1.0 16-29\n1.0 30-44\n\neducation:\n4.0 Level 2/Level 3/Apprenticeship/Other\n4.0 No Qualifications/Level 1\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n6.0 normal\n2.0 vegetarian\n\ngender:\n4.0 Man\n4.0 Woman\n\nage:\n3.0 16-29\n3.0 45-59\n2.0 30-44\n\neducation:\n5.0 No Qualifications/Level 1\n2.0 Level 2/Level 3/Apprenticeship/Other\n1.0 Level 4 and above\n\nethnicity:\n6.0 White\n2.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n7.0 normal\n1.0 vegetarian\n\ngender:\n4.0 Woman\n4.0 Man\n\nage:\n4.0 60+\n2.0 30-44\n1.0 45-59\n1.0 16-29\n\neducation:\n4.0 Level 2/Level 3/Apprenticeship/Other\n3.0 Level 4 and above\n1.0 No Qualifications/Level 1\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n8\n\ndietary reqs:\n6.0 normal\n2.0 vegetarian\n\ngender:\n4.0 Woman\n4.0 Man\n\nage:\n2.0 60+\n2.0 16-29\n2.0 30-44\n2.0 45-59\n\neducation:\n5.0 Level 4 and above\n2.0 Level 2/Level 3/Apprenticeship/Other\n1.0 No Qualifications/Level 1\n\nethnicity:\n7.0 White\n1.0 BAME\";\"Group size:\n7\n\ndietary reqs:\n4.0 normal\n2.0 vegetarian\n1.0 nut allergy\n\ngender:\n4.0 Man\n3.0 Woman\n\nage:\n3.0 30-44\n2.0 60+\n2.0 16-29\n\neducation:\n5.0 Level 2/Level 3/Apprenticeship/Other\n1.0 No Qualifications/Level 1\n1.0 Level 4 and above\n\nethnicity:\n5.0 White\n2.0 BAME\";\"Group size:\n7\n\ndietary reqs:\n7.0 normal\n\ngender:\n4.0 Woman\n3.0 Man\n\nage:\n4.0 45-59\n1.0 16-29\n1.0 60+\n1.0 30-44\n\neducation:\n3.0 Level 2/Level 3/Apprenticeship/Other\n3.0 No Qualifications/Level 1\n1.0 Level 4 and above\n\nethnicity:\n5.0 White\n2.0 BAME\"\n\"Diversity:\n22.9%\";;;;;;;;;;;;;;\n",
+ "csv_raw_head": [
+  "name;dietary reqs;gender;age;education;ethnicity;region;photo consent;audio consent",
+  "Abner Nigel;no fish;Female;45-59;Level 4 and above;White;Urban;yes;yes",
+  "Lane Hayward;normal;Male;16-29;No Qualifications/Level 1;White;Urban;yes;yes",
+  "Jayde Patterson;vegetarian;Female;45-59;Level 2/Level 3/Apprenticeship/Other;White;Urban;yes;yes"
+ ],
+ "csv_first_component_only_equals_raw": true,
+ "xlsx_all": {
+  "Raw Data": {
+   "shape": [
+    111,
+    9
+   ],
+   "sha256": "f57ba301516f3e755f255760ebaabb857e08be154453af93fd898bd4031b7667"
+  },
+  "Mapped Data": {
+   "shape": [
+    111,
+    9
+   ],
+   "sha256": "cdb71f7ef740d7634abc512ecc60979472a004acf8d2a9f058e484f9cb3b0bb5"
+  },
+  "Terminology": {
+   "shape": [
+    139,
+    3
+   ],
+   "sha256": "d97f489ab291a96f353dad0252caddabefee96c418887b0add1ef59c3414b402"
+  },
+  "HERMES+Legacy - Summary": {
+   "shape": [
+    3,
+    5
+   ],
+   "sha256": "1f33fbcc2c3e453c41d4dc973f9a9c6c7095f6c4afdb51d91d3d0e68c52b5774"
+  },
+  "HERMES+Legacy - Round 1": {
+   "shape": [
+    11,
+    15
+   ],
+   "sha256": "6121889652c26da5ed842c822769216b8dc7100284681c086478513042830a81"
+  },
+  "HERMES+Legacy - Round 2": {
+   "shape": [
+    11,
+    15
+   ],
+   "sha256": "a7ba17b0e49179c20ce0e0e2c3269ae5312d28188e20787dbd89ccaaadf5aa6f"
+  },
+  "HERMES+Legacy - Round 3": {
+   "shape": [
+    11,
+    15
+   ],
+   "sha256": "d0869ad9bbb3e5ec41bafcf9ec2f1b21b10f65d51c192942c4961af5723ec0dd"
+  },
+  "HERMES+Legacy - Round 4": {
+   "shape": [
+    13,
+    12
+   ],
+   "sha256": "5eb7031a88226fc7e1862dd0d593507dc29672ea64a720cd5f753654bee61204"
+  },
+  "DREAM - Summary": {
+   "shape": [
+    3,
+    3
+   ],
+   "sha256": "a393832e8179671e56b4e47afc553ad1a6185c97cf88314821ab8f4b54501d98"
+  },
+  "DREAM - Round 1": {
+   "shape": [
+    11,
+    15
+   ],
+   "sha256": "05528fdde5300bf0e34d88c62221031960e8d9caf3d285770e1a6999afd76b47"
+  },
+  "DREAM - Round 2": {
+   "shape": [
+    11,
+    15
+   ],
+   "sha256": "dc845ca31e0ad43151528c62fff6fb3ac15d64f961282af5e0c9e417ecf26399"
+  }
+ },
+ "xlsx_all_sheet_order": [
+  "Raw Data",
+  "Mapped Data",
+  "Terminology",
+  "HERMES+Legacy - Summary",
+  "HERMES+Legacy - Round 1",
+  "HERMES+Legacy - Round 2",
+  "HERMES+Legacy - Round 3",
+  "HERMES+Legacy - Round 4",
+  "DREAM - Summary",
+  "DREAM - Round 1",
+  "DREAM - Round 2"
+ ],
+ "nothing_to_export_error": {
+  "type": "Exception",
+  "message": "Nothing to export -- the selected item(s) may have been renamed or deleted. Please use \"Export as...\" again to choose what to export."
+ }
+}

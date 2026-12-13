@@ -1,0 +1,52 @@
+name: Set up the GroupSelect workspace
+description: >
+  Check out groupselect-app's three sibling repositories next to it (the build and the pnpm
+  `link:` dependency assume that layout), install the toolchains and the JavaScript
+  dependencies. The caller must already have checked out this repository with
+  `path: groupselect-app` (it has to, to reach this action).
+
+inputs:
+  base-app-ref:
+    description: Ref of sortitionfoundation/base-app.
+    default: v0.3.0
+  datahandling-ref:
+    description: Ref of sortitionfoundation/datahandling.
+    default: v0.2.0
+  groupselect-lib-ref:
+    description: Ref of sortitionfoundation/groupselect-lib (consumed unmodified).
+    default: v0.4.0
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/checkout@v4
+      with:
+        repository: sortitionfoundation/base-app
+        ref: ${{ inputs.base-app-ref }}
+        path: base-app
+    - uses: actions/checkout@v4
+      with:
+        repository: sortitionfoundation/datahandling
+        ref: ${{ inputs.datahandling-ref }}
+        path: datahandling
+    - uses: actions/checkout@v4
+      with:
+        repository: sortitionfoundation/groupselect-lib
+        ref: ${{ inputs.groupselect-lib-ref }}
+        path: groupselect-lib
+
+    - uses: astral-sh/setup-uv@v5
+      with:
+        python-version: "3.12"
+    - uses: pnpm/action-setup@v4
+      with:
+        version: 12.8.1
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 22
+
+    - name: Install JavaScript dependencies
+      shell: bash
+      run: |
+        pnpm --dir base-app/ts install --frozen-lockfile
+        pnpm --dir groupselect-app/ts install --frozen-lockfile

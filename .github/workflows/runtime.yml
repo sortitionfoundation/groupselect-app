@@ -1,0 +1,51 @@
+name: Build site
+
+# Reusable: build the self-hosted runtime (wheels + Pyodide + manifest) and the static
+# bundle, and publish it as the `site` artifact. Pages and the desktop build both consume
+# that one artifact, so they ship identical bytes.
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: groupselect-app
+      - uses: ./groupselect-app/.github/actions/setup-workspace
+
+      - name: Build the runtime (wheels, vendored openpyxl, Pyodide + packages)
+        working-directory: groupselect-app/ts
+        # --vendor: Pyodide 314 has no openpyxl/et-xmlfile (committed in ts/vendor).
+        # --fetch-pyodide-packages: numpy/pandas/..., sha256-verified against the Pyodide lock.
+        run: pnpm run runtime --vendor vendor --fetch-pyodide-packages
+
+      - name: Validate the manifest
+        working-directory: groupselect-app/ts
+        run: pnpm test tests/manifest.test.ts
+
+      - name: Build the bundle
+        working-directory: groupselect-app/ts
+        run: pnpm build
+
+      - name: Guard - fully self-hosted
+        working-directory: groupselect-app/ts/dist
+        run: |
+          if grep -rl "cdn.jsdelivr.net" manifest.json assets; then
+            echo "dist references a third-party CDN" >&2
+            exit 1
+          fi
+          test -f pyodide-*/pyodide.asm.wasm
+          ls pyodide-*/ | grep -E '^(numpy|pandas)-' # the fetched packages are really there
+          du -sh . pyodide-* wheels
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: groupselect-app/ts/dist
+          if-no-files-found: error
+          retention-days: 7

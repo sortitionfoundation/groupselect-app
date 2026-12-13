@@ -1,0 +1,58 @@
+name: Browser tests
+
+# Reusable: Playwright smoke tests in real Chromium (boot Pyodide, load example, generate,
+# export XLSX). Without `site-url` it serves the `site` artifact under a Pages-style subpath
+# (/groupselect-app/, short Cache-Control, application/wasm); with it, it tests that URL.
+on:
+  workflow_call:
+    inputs:
+      site-url:
+        description: Test this deployed URL instead of the `site` artifact.
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: groupselect-app
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.8.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@v4
+        if: inputs.site-url == ''
+        with:
+          name: site
+          path: groupselect-app/ts/dist
+
+      - name: Install Playwright
+        working-directory: groupselect-app/ts/e2e
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
+
+      - name: Run the smoke tests
+        working-directory: groupselect-app/ts/e2e
+        env:
+          SITE_URL: ${{ inputs.site-url }}
+        run: |
+          if [ -z "$SITE_URL" ]; then unset SITE_URL; fi
+          pnpm exec playwright test
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report${{ inputs.site-url != '' && '-live' || '' }}
+          path: |
+            groupselect-app/ts/e2e/playwright-report
+            groupselect-app/ts/e2e/test-results
+          retention-days: 7

@@ -1,0 +1,12 @@
+{
+  "name": "groupselect-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser smoke tests against a built (or deployed) GroupSelect site. Separate from the app's own package so Playwright is only installed where it runs.",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1"
+  }
+}

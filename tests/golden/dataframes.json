@@ -1,0 +1,3663 @@
+{
+ "fields_display": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "column_naming": {
+  "0": "name",
+  "1": "dietary reqs",
+  "2": "gender",
+  "3": "age",
+  "4": "education",
+  "5": "ethnicity",
+  "6": "region",
+  "7": "photo consent",
+  "8": "audio consent"
+ },
+ "raw": {
+  "index": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "columns": [
+   "name",
+   "dietary reqs",
+   "gender",
+   "age",
+   "education",
+   "ethnicity",
+   "region",
+   "photo consent",
+   "audio consent"
+  ],
+  "data": [
+   [
+    "Abner Nigel",
+    "no fish",
+    "Female",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Lane Hayward",
+    "normal",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Jayde Patterson",
+    "vegetarian",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Eleanora Peterson",
+    "vegetarian",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Wilson Selby",
+    "vegetarian",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Caelie Abrams",
+    "normal",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Brooklyn Waller",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Jemima Hall",
+    "vegetarian",
+    "Female",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "no"
+   ],
+   [
+    "Rae Hooper",
+    "normal",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Alannis Porter",
+    "normal",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Jerald Cropper",
+    "vegetarian",
+    "Female",
+    "30-44",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Richardine Mercer",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Louie Roydon",
+    "normal",
+    "Male",
+    "60+",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Albin Albertson",
+    "normal",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Jaynie Hillam",
+    "normal",
+    "Female",
+    "45-59",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Darnell Marley",
+    "normal",
+    "Female",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Adriana Wardrobe",
+    "vegetarian",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Rebecca Taylor",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Lavonne Payton",
+    "normal",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Keri Sutton",
+    "normal",
+    "Male",
+    "60+",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Jemmy Forrest",
+    "normal",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Kaety Woods",
+    "normal",
+    "Male",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Marni Shepherd",
+    "normal",
+    "Male",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Meriel Eccleston",
+    "vegetarian",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "w",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Morty Thwaite",
+    "normal",
+    "Male",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Zack Woodham",
+    "normal",
+    "Male",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Eddie Christopher",
+    "normal",
+    "Male",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Beaumont Dickson",
+    "normal",
+    "Female",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Zac Geary",
+    "normal",
+    "Male",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Suzan Wilmer",
+    "normal",
+    "Female",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Mia Battle",
+    "normal",
+    "Female",
+    "60+",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Krystine Brassington",
+    "normal",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Malcolm Bell",
+    "nut allergy",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Tamia Lum",
+    "normal",
+    "Female",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Korey Bone",
+    "normal",
+    "Male",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "no",
+    "no"
+   ],
+   [
+    "Patton Jacobs",
+    "vegetarian",
+    "Male",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Garrett Powers",
+    "normal",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Delight Blackbourne",
+    "normal",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Cal Hodges",
+    "normal",
+    "Male",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Nellie Denzil",
+    "normal",
+    "Male",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Don Bannister",
+    "normal",
+    "Male",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Sheard Lovell",
+    "normal",
+    "Male",
+    "60+",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Theodora Strudwick",
+    "vegetarian",
+    "Male",
+    "16-29",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Lennie Myers",
+    "normal",
+    "Male",
+    "60+",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Dene Cox",
+    "normal",
+    "Male",
+    "30-44",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Marley Waterman",
+    "normal",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Meadow Southgate",
+    "normal",
+    "Female",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Sawyer Snyder",
+    "normal",
+    "Female",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "no",
+    "yes"
+   ],
+   [
+    "Ronny Poindexter",
+    "vegetarian",
+    "Female",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Messiah Lynwood",
+    "normal",
+    "Male",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Jeremiah Millard",
+    "normal",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Cherie Thorley",
+    "normal",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Racquel Colt",
+    "normal",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ricki Courtney",
+    "normal",
+    "Female",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Abe Tennyson",
+    "normal",
+    "Male",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Pip Auteberry",
+    "normal",
+    "Female",
+    "30-44",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Dulcibella Elliott",
+    "vegetarian",
+    "Male",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Elmer Minett",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Kieran Lovel",
+    "normal",
+    "Female",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Dulcibella Backus",
+    "normal",
+    "Female",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Lynn Madison",
+    "normal",
+    "Male",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Fay Thompsett",
+    "normal",
+    "Male",
+    "60+",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Geneva Marlow",
+    "normal",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Savanna Revie",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Cierra Prescott",
+    "normal",
+    "Male",
+    "45-59",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Messiah Huxley",
+    "normal",
+    "Male",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Jaxson Bull",
+    "normal",
+    "Female",
+    "16-29",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Keegan Nye",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "w",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Janetta Foster",
+    "normal",
+    "Female",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Kian Close",
+    "normal",
+    "Male",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "maybe",
+    "no"
+   ],
+   [
+    "Trev Foss",
+    "normal",
+    "Female",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ashleigh Whitney",
+    "normal",
+    "Female",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Donald Allan",
+    "normal",
+    "Male",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "no",
+    "yes"
+   ],
+   [
+    "Hortense Platt",
+    "normal",
+    "Male",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Coreen Snider",
+    "normal",
+    "Male",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Elfreda Adamson",
+    "halal",
+    "Female",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Chanelle Becket",
+    "normal",
+    "Female",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Kilie Hunter",
+    "normal",
+    "Female",
+    "60+",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Hiram Bloxam",
+    "normal",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Dean Jacobson",
+    "normal",
+    "Female",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Orpha Fairchild",
+    "normal",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "maybe",
+    "no"
+   ],
+   [
+    "Flossie Mayes",
+    "normal",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ann Tennyson",
+    "normal",
+    "Female",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Suzie Appleton",
+    "vegetarian",
+    "Male",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Belinda Elder",
+    "vegetarian",
+    "Female",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Page Young",
+    "normal",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Bertrand Whinery",
+    "normal",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "maybe",
+    "no"
+   ],
+   [
+    "Arthur Blakeley",
+    "vegetarian",
+    "Female",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Mary AnnLeavitt",
+    "normal",
+    "Female",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Erma Seward",
+    "normal",
+    "Female",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Gracelynn Evelyn",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Corine Berry",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Sanford Sherburn",
+    "vegan",
+    "Male",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Kalla Carver",
+    "normal",
+    "Male",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Cleveland Hambleton",
+    "normal",
+    "Other",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "yes",
+    "no"
+   ],
+   [
+    "Niles Jacobson",
+    "normal",
+    "Female",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Maggie Bristol",
+    "normal",
+    "Female",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Bonnie Appleby",
+    "vegetarian",
+    "Male",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Floella Drake",
+    "normal",
+    "Male",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Odetta Waterman",
+    "normal",
+    "Female",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Cherry Penn",
+    "normal",
+    "Male",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "no",
+    "no"
+   ],
+   [
+    "Laurel Wade",
+    "normal",
+    "Female",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ron Moors",
+    "normal",
+    "Male",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Addy Caulfield",
+    "vegetarian",
+    "Male",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ben Cooper",
+    "normal",
+    "Female",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Eliott Woodcock",
+    "fish allergy",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Amy Kingston",
+    "normal",
+    "Female",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Corie Rake",
+    "normal",
+    "Female",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Jaquelyn Reed",
+    "normal",
+    "Male",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "black and minority ethnic",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Benedict Hibbert",
+    "normal",
+    "Female",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ]
+  ]
+ },
+ "mapped": {
+  "index": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "columns": [
+   "name",
+   "dietary reqs",
+   "gender",
+   "age",
+   "education",
+   "ethnicity",
+   "region",
+   "photo consent",
+   "audio consent"
+  ],
+  "data": [
+   [
+    "Abner Nigel",
+    "no fish",
+    "Woman",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Lane Hayward",
+    "normal",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Jayde Patterson",
+    "vegetarian",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Eleanora Peterson",
+    "vegetarian",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Wilson Selby",
+    "vegetarian",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Caelie Abrams",
+    "normal",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Brooklyn Waller",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Jemima Hall",
+    "vegetarian",
+    "Woman",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "no"
+   ],
+   [
+    "Rae Hooper",
+    "normal",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Alannis Porter",
+    "normal",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Jerald Cropper",
+    "vegetarian",
+    "Woman",
+    "30-44",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Richardine Mercer",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Louie Roydon",
+    "normal",
+    "Man",
+    "60+",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Albin Albertson",
+    "normal",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Jaynie Hillam",
+    "normal",
+    "Woman",
+    "45-59",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Darnell Marley",
+    "normal",
+    "Woman",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Adriana Wardrobe",
+    "vegetarian",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Rebecca Taylor",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Lavonne Payton",
+    "normal",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Keri Sutton",
+    "normal",
+    "Man",
+    "60+",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Jemmy Forrest",
+    "normal",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Kaety Woods",
+    "normal",
+    "Man",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Marni Shepherd",
+    "normal",
+    "Man",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Meriel Eccleston",
+    "vegetarian",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Morty Thwaite",
+    "normal",
+    "Man",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Zack Woodham",
+    "normal",
+    "Man",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Eddie Christopher",
+    "normal",
+    "Man",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Beaumont Dickson",
+    "normal",
+    "Woman",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Zac Geary",
+    "normal",
+    "Man",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Suzan Wilmer",
+    "normal",
+    "Woman",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Mia Battle",
+    "normal",
+    "Woman",
+    "60+",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Krystine Brassington",
+    "normal",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Malcolm Bell",
+    "nut allergy",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Tamia Lum",
+    "normal",
+    "Woman",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Korey Bone",
+    "normal",
+    "Man",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "no",
+    "no"
+   ],
+   [
+    "Patton Jacobs",
+    "vegetarian",
+    "Man",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Garrett Powers",
+    "normal",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Delight Blackbourne",
+    "normal",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Cal Hodges",
+    "normal",
+    "Man",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Nellie Denzil",
+    "normal",
+    "Man",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Don Bannister",
+    "normal",
+    "Man",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Sheard Lovell",
+    "normal",
+    "Man",
+    "60+",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Theodora Strudwick",
+    "vegetarian",
+    "Man",
+    "16-29",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Lennie Myers",
+    "normal",
+    "Man",
+    "60+",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Dene Cox",
+    "normal",
+    "Man",
+    "30-44",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Marley Waterman",
+    "normal",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Meadow Southgate",
+    "normal",
+    "Woman",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Sawyer Snyder",
+    "normal",
+    "Woman",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "no",
+    "yes"
+   ],
+   [
+    "Ronny Poindexter",
+    "vegetarian",
+    "Woman",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Messiah Lynwood",
+    "normal",
+    "Man",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Jeremiah Millard",
+    "normal",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Cherie Thorley",
+    "normal",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Racquel Colt",
+    "normal",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ricki Courtney",
+    "normal",
+    "Woman",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Abe Tennyson",
+    "normal",
+    "Man",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Pip Auteberry",
+    "normal",
+    "Woman",
+    "30-44",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Dulcibella Elliott",
+    "vegetarian",
+    "Man",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Elmer Minett",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Kieran Lovel",
+    "normal",
+    "Woman",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Dulcibella Backus",
+    "normal",
+    "Woman",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Lynn Madison",
+    "normal",
+    "Man",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Fay Thompsett",
+    "normal",
+    "Man",
+    "60+",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Geneva Marlow",
+    "normal",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Savanna Revie",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Cierra Prescott",
+    "normal",
+    "Man",
+    "45-59",
+    "Level 4 and above",
+    "BAME",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Messiah Huxley",
+    "normal",
+    "Man",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Jaxson Bull",
+    "normal",
+    "Woman",
+    "16-29",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Keegan Nye",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Janetta Foster",
+    "normal",
+    "Woman",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Kian Close",
+    "normal",
+    "Man",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "maybe",
+    "no"
+   ],
+   [
+    "Trev Foss",
+    "normal",
+    "Woman",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ashleigh Whitney",
+    "normal",
+    "Woman",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Donald Allan",
+    "normal",
+    "Man",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "no",
+    "yes"
+   ],
+   [
+    "Hortense Platt",
+    "normal",
+    "Man",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Coreen Snider",
+    "normal",
+    "Man",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Elfreda Adamson",
+    "halal",
+    "Woman",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Chanelle Becket",
+    "normal",
+    "Woman",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Kilie Hunter",
+    "normal",
+    "Woman",
+    "60+",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Hiram Bloxam",
+    "normal",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Dean Jacobson",
+    "normal",
+    "Woman",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Orpha Fairchild",
+    "normal",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "BAME",
+    "Urban",
+    "maybe",
+    "no"
+   ],
+   [
+    "Flossie Mayes",
+    "normal",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ann Tennyson",
+    "normal",
+    "Woman",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Suzie Appleton",
+    "vegetarian",
+    "Man",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "no"
+   ],
+   [
+    "Belinda Elder",
+    "vegetarian",
+    "Woman",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Page Young",
+    "normal",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Bertrand Whinery",
+    "normal",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "maybe",
+    "no"
+   ],
+   [
+    "Arthur Blakeley",
+    "vegetarian",
+    "Woman",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Mary AnnLeavitt",
+    "normal",
+    "Woman",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Erma Seward",
+    "normal",
+    "Woman",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Gracelynn Evelyn",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Corine Berry",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Sanford Sherburn",
+    "vegan",
+    "Man",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Kalla Carver",
+    "normal",
+    "Man",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Cleveland Hambleton",
+    "normal",
+    "Other",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Rural",
+    "yes",
+    "no"
+   ],
+   [
+    "Niles Jacobson",
+    "normal",
+    "Woman",
+    "30-44",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Maggie Bristol",
+    "normal",
+    "Woman",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Bonnie Appleby",
+    "vegetarian",
+    "Man",
+    "30-44",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Floella Drake",
+    "normal",
+    "Man",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "maybe",
+    "yes"
+   ],
+   [
+    "Odetta Waterman",
+    "normal",
+    "Woman",
+    "45-59",
+    "No Qualifications/Level 1",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Cherry Penn",
+    "normal",
+    "Man",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "no",
+    "no"
+   ],
+   [
+    "Laurel Wade",
+    "normal",
+    "Woman",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ron Moors",
+    "normal",
+    "Man",
+    "60+",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Addy Caulfield",
+    "vegetarian",
+    "Man",
+    "16-29",
+    "Level 4 and above",
+    "White",
+    "Rural",
+    "yes",
+    "yes"
+   ],
+   [
+    "Ben Cooper",
+    "normal",
+    "Woman",
+    "16-29",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Eliott Woodcock",
+    "fish allergy",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Amy Kingston",
+    "normal",
+    "Woman",
+    "60+",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Corie Rake",
+    "normal",
+    "Woman",
+    "45-59",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ],
+   [
+    "Jaquelyn Reed",
+    "normal",
+    "Man",
+    "30-44",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "BAME",
+    "Urban",
+    "no",
+    "yes"
+   ],
+   [
+    "Benedict Hibbert",
+    "normal",
+    "Woman",
+    "16-29",
+    "No Qualifications/Level 1",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ]
+  ]
+ },
+ "terminology": {
+  "index": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137
+  ],
+  "columns": [
+   "Column",
+   "Term found",
+   "Term used"
+  ],
+  "data": [
+   [
+    "name",
+    "Abe Tennyson",
+    "Abe Tennyson"
+   ],
+   [
+    "name",
+    "Abner Nigel",
+    "Abner Nigel"
+   ],
+   [
+    "name",
+    "Addy Caulfield",
+    "Addy Caulfield"
+   ],
+   [
+    "name",
+    "Adriana Wardrobe",
+    "Adriana Wardrobe"
+   ],
+   [
+    "name",
+    "Alannis Porter",
+    "Alannis Porter"
+   ],
+   [
+    "name",
+    "Albin Albertson",
+    "Albin Albertson"
+   ],
+   [
+    "name",
+    "Amy Kingston",
+    "Amy Kingston"
+   ],
+   [
+    "name",
+    "Ann Tennyson",
+    "Ann Tennyson"
+   ],
+   [
+    "name",
+    "Arthur Blakeley",
+    "Arthur Blakeley"
+   ],
+   [
+    "name",
+    "Ashleigh Whitney",
+    "Ashleigh Whitney"
+   ],
+   [
+    "name",
+    "Beaumont Dickson",
+    "Beaumont Dickson"
+   ],
+   [
+    "name",
+    "Belinda Elder",
+    "Belinda Elder"
+   ],
+   [
+    "name",
+    "Ben Cooper",
+    "Ben Cooper"
+   ],
+   [
+    "name",
+    "Benedict Hibbert",
+    "Benedict Hibbert"
+   ],
+   [
+    "name",
+    "Bertrand Whinery",
+    "Bertrand Whinery"
+   ],
+   [
+    "name",
+    "Bonnie Appleby",
+    "Bonnie Appleby"
+   ],
+   [
+    "name",
+    "Brooklyn Waller",
+    "Brooklyn Waller"
+   ],
+   [
+    "name",
+    "Caelie Abrams",
+    "Caelie Abrams"
+   ],
+   [
+    "name",
+    "Cal Hodges",
+    "Cal Hodges"
+   ],
+   [
+    "name",
+    "Chanelle Becket",
+    "Chanelle Becket"
+   ],
+   [
+    "name",
+    "Cherie Thorley",
+    "Cherie Thorley"
+   ],
+   [
+    "name",
+    "Cherry Penn",
+    "Cherry Penn"
+   ],
+   [
+    "name",
+    "Cierra Prescott",
+    "Cierra Prescott"
+   ],
+   [
+    "name",
+    "Cleveland Hambleton",
+    "Cleveland Hambleton"
+   ],
+   [
+    "name",
+    "Coreen Snider",
+    "Coreen Snider"
+   ],
+   [
+    "name",
+    "Corie Rake",
+    "Corie Rake"
+   ],
+   [
+    "name",
+    "Corine Berry",
+    "Corine Berry"
+   ],
+   [
+    "name",
+    "Darnell Marley",
+    "Darnell Marley"
+   ],
+   [
+    "name",
+    "Dean Jacobson",
+    "Dean Jacobson"
+   ],
+   [
+    "name",
+    "Delight Blackbourne",
+    "Delight Blackbourne"
+   ],
+   [
+    "name",
+    "Dene Cox",
+    "Dene Cox"
+   ],
+   [
+    "name",
+    "Don Bannister",
+    "Don Bannister"
+   ],
+   [
+    "name",
+    "Donald Allan",
+    "Donald Allan"
+   ],
+   [
+    "name",
+    "Dulcibella Backus",
+    "Dulcibella Backus"
+   ],
+   [
+    "name",
+    "Dulcibella Elliott",
+    "Dulcibella Elliott"
+   ],
+   [
+    "name",
+    "Eddie Christopher",
+    "Eddie Christopher"
+   ],
+   [
+    "name",
+    "Eleanora Peterson",
+    "Eleanora Peterson"
+   ],
+   [
+    "name",
+    "Elfreda Adamson",
+    "Elfreda Adamson"
+   ],
+   [
+    "name",
+    "Eliott Woodcock",
+    "Eliott Woodcock"
+   ],
+   [
+    "name",
+    "Elmer Minett",
+    "Elmer Minett"
+   ],
+   [
+    "name",
+    "Erma Seward",
+    "Erma Seward"
+   ],
+   [
+    "name",
+    "Fay Thompsett",
+    "Fay Thompsett"
+   ],
+   [
+    "name",
+    "Floella Drake",
+    "Floella Drake"
+   ],
+   [
+    "name",
+    "Flossie Mayes",
+    "Flossie Mayes"
+   ],
+   [
+    "name",
+    "Garrett Powers",
+    "Garrett Powers"
+   ],
+   [
+    "name",
+    "Geneva Marlow",
+    "Geneva Marlow"
+   ],
+   [
+    "name",
+    "Gracelynn Evelyn",
+    "Gracelynn Evelyn"
+   ],
+   [
+    "name",
+    "Hiram Bloxam",
+    "Hiram Bloxam"
+   ],
+   [
+    "name",
+    "Hortense Platt",
+    "Hortense Platt"
+   ],
+   [
+    "name",
+    "Janetta Foster",
+    "Janetta Foster"
+   ],
+   [
+    "name",
+    "Jaquelyn Reed",
+    "Jaquelyn Reed"
+   ],
+   [
+    "name",
+    "Jaxson Bull",
+    "Jaxson Bull"
+   ],
+   [
+    "name",
+    "Jayde Patterson",
+    "Jayde Patterson"
+   ],
+   [
+    "name",
+    "Jaynie Hillam",
+    "Jaynie Hillam"
+   ],
+   [
+    "name",
+    "Jemima Hall",
+    "Jemima Hall"
+   ],
+   [
+    "name",
+    "Jemmy Forrest",
+    "Jemmy Forrest"
+   ],
+   [
+    "name",
+    "Jerald Cropper",
+    "Jerald Cropper"
+   ],
+   [
+    "name",
+    "Jeremiah Millard",
+    "Jeremiah Millard"
+   ],
+   [
+    "name",
+    "Kaety Woods",
+    "Kaety Woods"
+   ],
+   [
+    "name",
+    "Kalla Carver",
+    "Kalla Carver"
+   ],
+   [
+    "name",
+    "Keegan Nye",
+    "Keegan Nye"
+   ],
+   [
+    "name",
+    "Keri Sutton",
+    "Keri Sutton"
+   ],
+   [
+    "name",
+    "Kian Close",
+    "Kian Close"
+   ],
+   [
+    "name",
+    "Kieran Lovel",
+    "Kieran Lovel"
+   ],
+   [
+    "name",
+    "Kilie Hunter",
+    "Kilie Hunter"
+   ],
+   [
+    "name",
+    "Korey Bone",
+    "Korey Bone"
+   ],
+   [
+    "name",
+    "Krystine Brassington",
+    "Krystine Brassington"
+   ],
+   [
+    "name",
+    "Lane Hayward",
+    "Lane Hayward"
+   ],
+   [
+    "name",
+    "Laurel Wade",
+    "Laurel Wade"
+   ],
+   [
+    "name",
+    "Lavonne Payton",
+    "Lavonne Payton"
+   ],
+   [
+    "name",
+    "Lennie Myers",
+    "Lennie Myers"
+   ],
+   [
+    "name",
+    "Louie Roydon",
+    "Louie Roydon"
+   ],
+   [
+    "name",
+    "Lynn Madison",
+    "Lynn Madison"
+   ],
+   [
+    "name",
+    "Maggie Bristol",
+    "Maggie Bristol"
+   ],
+   [
+    "name",
+    "Malcolm Bell",
+    "Malcolm Bell"
+   ],
+   [
+    "name",
+    "Marley Waterman",
+    "Marley Waterman"
+   ],
+   [
+    "name",
+    "Marni Shepherd",
+    "Marni Shepherd"
+   ],
+   [
+    "name",
+    "Mary AnnLeavitt",
+    "Mary AnnLeavitt"
+   ],
+   [
+    "name",
+    "Meadow Southgate",
+    "Meadow Southgate"
+   ],
+   [
+    "name",
+    "Meriel Eccleston",
+    "Meriel Eccleston"
+   ],
+   [
+    "name",
+    "Messiah Huxley",
+    "Messiah Huxley"
+   ],
+   [
+    "name",
+    "Messiah Lynwood",
+    "Messiah Lynwood"
+   ],
+   [
+    "name",
+    "Mia Battle",
+    "Mia Battle"
+   ],
+   [
+    "name",
+    "Morty Thwaite",
+    "Morty Thwaite"
+   ],
+   [
+    "name",
+    "Nellie Denzil",
+    "Nellie Denzil"
+   ],
+   [
+    "name",
+    "Niles Jacobson",
+    "Niles Jacobson"
+   ],
+   [
+    "name",
+    "Odetta Waterman",
+    "Odetta Waterman"
+   ],
+   [
+    "name",
+    "Orpha Fairchild",
+    "Orpha Fairchild"
+   ],
+   [
+    "name",
+    "Page Young",
+    "Page Young"
+   ],
+   [
+    "name",
+    "Patton Jacobs",
+    "Patton Jacobs"
+   ],
+   [
+    "name",
+    "Pip Auteberry",
+    "Pip Auteberry"
+   ],
+   [
+    "name",
+    "Racquel Colt",
+    "Racquel Colt"
+   ],
+   [
+    "name",
+    "Rae Hooper",
+    "Rae Hooper"
+   ],
+   [
+    "name",
+    "Rebecca Taylor",
+    "Rebecca Taylor"
+   ],
+   [
+    "name",
+    "Richardine Mercer",
+    "Richardine Mercer"
+   ],
+   [
+    "name",
+    "Ricki Courtney",
+    "Ricki Courtney"
+   ],
+   [
+    "name",
+    "Ron Moors",
+    "Ron Moors"
+   ],
+   [
+    "name",
+    "Ronny Poindexter",
+    "Ronny Poindexter"
+   ],
+   [
+    "name",
+    "Sanford Sherburn",
+    "Sanford Sherburn"
+   ],
+   [
+    "name",
+    "Savanna Revie",
+    "Savanna Revie"
+   ],
+   [
+    "name",
+    "Sawyer Snyder",
+    "Sawyer Snyder"
+   ],
+   [
+    "name",
+    "Sheard Lovell",
+    "Sheard Lovell"
+   ],
+   [
+    "name",
+    "Suzan Wilmer",
+    "Suzan Wilmer"
+   ],
+   [
+    "name",
+    "Suzie Appleton",
+    "Suzie Appleton"
+   ],
+   [
+    "name",
+    "Tamia Lum",
+    "Tamia Lum"
+   ],
+   [
+    "name",
+    "Theodora Strudwick",
+    "Theodora Strudwick"
+   ],
+   [
+    "name",
+    "Trev Foss",
+    "Trev Foss"
+   ],
+   [
+    "name",
+    "Wilson Selby",
+    "Wilson Selby"
+   ],
+   [
+    "name",
+    "Zac Geary",
+    "Zac Geary"
+   ],
+   [
+    "name",
+    "Zack Woodham",
+    "Zack Woodham"
+   ],
+   [
+    "dietary reqs",
+    "fish allergy",
+    "fish allergy"
+   ],
+   [
+    "dietary reqs",
+    "halal",
+    "halal"
+   ],
+   [
+    "dietary reqs",
+    "no fish",
+    "no fish"
+   ],
+   [
+    "dietary reqs",
+    "normal",
+    "normal"
+   ],
+   [
+    "dietary reqs",
+    "nut allergy",
+    "nut allergy"
+   ],
+   [
+    "dietary reqs",
+    "vegan",
+    "vegan"
+   ],
+   [
+    "dietary reqs",
+    "vegetarian",
+    "vegetarian"
+   ],
+   [
+    "gender",
+    "Female",
+    "Woman"
+   ],
+   [
+    "gender",
+    "Male",
+    "Man"
+   ],
+   [
+    "gender",
+    "Other",
+    "Other"
+   ],
+   [
+    "age",
+    "16-29",
+    "16-29"
+   ],
+   [
+    "age",
+    "30-44",
+    "30-44"
+   ],
+   [
+    "age",
+    "45-59",
+    "45-59"
+   ],
+   [
+    "age",
+    "60+",
+    "60+"
+   ],
+   [
+    "education",
+    "Level 2/Level 3/Apprenticeship/Other",
+    "Level 2/Level 3/Apprenticeship/Other"
+   ],
+   [
+    "education",
+    "Level 4 and above",
+    "Level 4 and above"
+   ],
+   [
+    "education",
+    "No Qualifications/Level 1",
+    "No Qualifications/Level 1"
+   ],
+   [
+    "ethnicity",
+    "BAME",
+    "BAME"
+   ],
+   [
+    "ethnicity",
+    "White",
+    "White"
+   ],
+   [
+    "ethnicity",
+    "black and minority ethnic",
+    "BAME"
+   ],
+   [
+    "ethnicity",
+    "w",
+    "White"
+   ],
+   [
+    "region",
+    "Rural",
+    "Rural"
+   ],
+   [
+    "region",
+    "Urban",
+    "Urban"
+   ],
+   [
+    "photo consent",
+    "maybe",
+    "maybe"
+   ],
+   [
+    "photo consent",
+    "no",
+    "no"
+   ],
+   [
+    "photo consent",
+    "yes",
+    "yes"
+   ],
+   [
+    "audio consent",
+    "no",
+    "no"
+   ],
+   [
+    "audio consent",
+    "yes",
+    "yes"
+   ]
+  ]
+ },
+ "partial_terms_quirk": {
+  "terms": {
+   "2": [
+    [
+     "Female",
+     "Woman"
+    ],
+    [
+     "Male",
+     "Man"
+    ]
+   ]
+  },
+  "mapped_column_2": [
+   "Woman",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Woman",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Man",
+   "Man",
+   "Woman",
+   "Man",
+   "Woman",
+   "Man",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Man",
+   "Woman",
+   "Man",
+   "Woman",
+   "Woman",
+   "Man",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   null,
+   "Woman",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Man",
+   "Woman",
+   "Man",
+   "Man",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Woman",
+   "Man",
+   "Woman"
+  ],
+  "n_nan": 1,
+  "stats_lines_column_2": [
+   "dietary reqs:\n6.5 normal\n1.2 vegetarian\n0.1 no fish\n0.1 nut allergy\n0.1 halal\n0.1 vegan\n0.1 fish allergy"
+  ]
+ }
+}

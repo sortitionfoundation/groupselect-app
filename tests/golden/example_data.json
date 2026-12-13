@@ -1,0 +1,291 @@
+{
+ "predefined": {
+  "100i_4j_3k_3d_data.csv": {
+   "title": "Example data: 100i_4j_3k_3d_data.csv",
+   "shape": [
+    100,
+    6
+   ],
+   "index_first_last": [
+    1,
+    100
+   ],
+   "column_naming": {
+    "0": "ID",
+    "1": "gender",
+    "2": "age",
+    "3": "region",
+    "4": "nation",
+    "5": "media"
+   },
+   "dtypes": [
+    "object"
+   ],
+   "first_row": [
+    "AA",
+    "male",
+    "older",
+    "rural",
+    "England",
+    "1"
+   ]
+  },
+  "30i_4j_3k_3d_data.csv": {
+   "title": "Example data: 30i_4j_3k_3d_data.csv",
+   "shape": [
+    30,
+    6
+   ],
+   "index_first_last": [
+    1,
+    30
+   ],
+   "column_naming": {
+    "0": "ID",
+    "1": "gender",
+    "2": "age",
+    "3": "region",
+    "4": "fixed",
+    "5": "allocation"
+   },
+   "dtypes": [
+    "object"
+   ],
+   "first_row": [
+    "1",
+    "male",
+    "older",
+    "rural",
+    "False",
+    "0"
+   ]
+  },
+  "default.csv": {
+   "title": "Example data: default.csv",
+   "shape": [
+    110,
+    9
+   ],
+   "index_first_last": [
+    1,
+    110
+   ],
+   "column_naming": {
+    "0": "name",
+    "1": "dietary reqs",
+    "2": "gender",
+    "3": "age",
+    "4": "education",
+    "5": "ethnicity",
+    "6": "region",
+    "7": "photo consent",
+    "8": "audio consent"
+   },
+   "dtypes": [
+    "object"
+   ],
+   "first_row": [
+    "Abner Nigel",
+    "no fish",
+    "Female",
+    "45-59",
+    "Level 4 and above",
+    "White",
+    "Urban",
+    "yes",
+    "yes"
+   ]
+  },
+  "sf_f_40.csv": {
+   "title": "Example data: sf_f_40.csv",
+   "shape": [
+    40,
+    8
+   ],
+   "index_first_last": [
+    1,
+    40
+   ],
+   "column_naming": {
+    "0": "ID",
+    "1": "a",
+    "2": "b",
+    "3": "c",
+    "4": "d",
+    "5": "e",
+    "6": "f",
+    "7": "g"
+   },
+   "dtypes": [
+    "object"
+   ],
+   "first_row": [
+    "1",
+    "a1",
+    "b1",
+    "c1",
+    "d1",
+    "e1",
+    "f1",
+    "g1"
+   ]
+  }
+ },
+ "synthetic": {
+  "20": {
+   "title": "Synthetic dataset (20 participants)",
+   "shape": [
+    20,
+    13
+   ],
+   "column_naming": {
+    "0": "Participant",
+    "1": "Field A",
+    "2": "Field B",
+    "3": "Field C",
+    "4": "Field D",
+    "5": "Field E",
+    "6": "Field F",
+    "7": "Field G",
+    "8": "Field H",
+    "9": "Field I",
+    "10": "Field J",
+    "11": "Field K",
+    "12": "Field L"
+   },
+   "index_first_last": [
+    1,
+    20
+   ],
+   "first_column_first_last": [
+    "Person 1",
+    "Person 20"
+   ],
+   "values_are_random_not_pinned": true
+  },
+  "40": {
+   "title": "Synthetic dataset (40 participants)",
+   "shape": [
+    40,
+    13
+   ],
+   "column_naming": {
+    "0": "Participant",
+    "1": "Field A",
+    "2": "Field B",
+    "3": "Field C",
+    "4": "Field D",
+    "5": "Field E",
+    "6": "Field F",
+    "7": "Field G",
+    "8": "Field H",
+    "9": "Field I",
+    "10": "Field J",
+    "11": "Field K",
+    "12": "Field L"
+   },
+   "index_first_last": [
+    1,
+    40
+   ],
+   "first_column_first_last": [
+    "Person 1",
+    "Person 40"
+   ],
+   "values_are_random_not_pinned": true
+  },
+  "60": {
+   "title": "Synthetic dataset (60 participants)",
+   "shape": [
+    60,
+    13
+   ],
+   "column_naming": {
+    "0": "Participant",
+    "1": "Field A",
+    "2": "Field B",
+    "3": "Field C",
+    "4": "Field D",
+    "5": "Field E",
+    "6": "Field F",
+    "7": "Field G",
+    "8": "Field H",
+    "9": "Field I",
+    "10": "Field J",
+    "11": "Field K",
+    "12": "Field L"
+   },
+   "index_first_last": [
+    1,
+    60
+   ],
+   "first_column_first_last": [
+    "Person 1",
+    "Person 60"
+   ],
+   "values_are_random_not_pinned": true
+  },
+  "80": {
+   "title": "Synthetic dataset (80 participants)",
+   "shape": [
+    80,
+    13
+   ],
+   "column_naming": {
+    "0": "Participant",
+    "1": "Field A",
+    "2": "Field B",
+    "3": "Field C",
+    "4": "Field D",
+    "5": "Field E",
+    "6": "Field F",
+    "7": "Field G",
+    "8": "Field H",
+    "9": "Field I",
+    "10": "Field J",
+    "11": "Field K",
+    "12": "Field L"
+   },
+   "index_first_last": [
+    1,
+    80
+   ],
+   "first_column_first_last": [
+    "Person 1",
+    "Person 80"
+   ],
+   "values_are_random_not_pinned": true
+  },
+  "100": {
+   "title": "Synthetic dataset (100 participants)",
+   "shape": [
+    100,
+    13
+   ],
+   "column_naming": {
+    "0": "Participant",
+    "1": "Field A",
+    "2": "Field B",
+    "3": "Field C",
+    "4": "Field D",
+    "5": "Field E",
+    "6": "Field F",
+    "7": "Field G",
+    "8": "Field H",
+    "9": "Field I",
+    "10": "Field J",
+    "11": "Field K",
+    "12": "Field L"
+   },
+   "index_first_last": [
+    1,
+    100
+   ],
+   "first_column_first_last": [
+    "Person 1",
+    "Person 100"
+   ],
+   "values_are_random_not_pinned": true
+  }
+ }
+}

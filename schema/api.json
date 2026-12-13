@@ -1,0 +1,804 @@
+{
+ "methods": {
+  "allocation.run": {
+   "params": [
+    {
+     "name": "setup_id",
+     "type": "int | None",
+     "required": false
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": true,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "results.tree",
+    "results.grid",
+    "results.summary",
+    "export.tree",
+    "generate.settings"
+   ]
+  },
+  "app.ping": {
+   "params": [],
+   "progress": false,
+   "mutating": false,
+   "dirties": true,
+   "invalidates": []
+  },
+  "export.repeat": {
+   "params": [],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "app.status",
+    "export.tree"
+   ]
+  },
+  "export.run": {
+   "params": [
+    {
+     "name": "format",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "selection",
+     "type": "dict[str, Any]",
+     "required": false
+    },
+    {
+     "name": "csv_sep",
+     "type": "str",
+     "required": false
+    },
+    {
+     "name": "csv_quote",
+     "type": "str",
+     "required": false
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "app.status",
+    "export.tree"
+   ]
+  },
+  "fields.move": {
+   "params": [
+    {
+     "name": "field_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "mode",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "index",
+     "type": "int | None",
+     "required": false
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "fields.usage",
+    "generate.settings",
+    "generate.manuals",
+    "results.grid",
+    "results.summary"
+   ]
+  },
+  "generate.addManual": {
+   "params": [
+    {
+     "name": "participant",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "group",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "generate.manuals"
+   ]
+  },
+  "generate.removeManual": {
+   "params": [
+    {
+     "name": "participant",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "generate.manuals"
+   ]
+  },
+  "generate.setPareto": {
+   "params": [
+    {
+     "name": "field_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "prob",
+     "type": "float",
+     "required": true
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "generate.settings",
+    "fields.usage"
+   ]
+  },
+  "generate.setSettings": {
+   "params": [
+    {
+     "name": "changes",
+     "type": "dict[str, Any]",
+     "required": false
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "generate.settings",
+    "generate.manuals",
+    "results.summary"
+   ]
+  },
+  "importing.commit": {
+   "params": [
+    {
+     "name": "file_token",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "columns",
+     "type": "list[ColumnChoice]",
+     "required": true
+    },
+    {
+     "name": "config",
+     "type": "dict[str, Any]",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "*"
+   ]
+  },
+  "importing.detectHeadings": {
+   "params": [
+    {
+     "name": "file_token",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "row",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "columns",
+     "type": "list[int]",
+     "required": true
+    },
+    {
+     "name": "config",
+     "type": "dict[str, Any]",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": false,
+   "dirties": true,
+   "invalidates": []
+  },
+  "importing.exampleCatalog": {
+   "params": [],
+   "progress": false,
+   "mutating": false,
+   "dirties": true,
+   "invalidates": []
+  },
+  "importing.loadExample": {
+   "params": [
+    {
+     "name": "kind",
+     "type": "str",
+     "required": false
+    },
+    {
+     "name": "name",
+     "type": "str | None",
+     "required": false
+    },
+    {
+     "name": "n",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "*"
+   ]
+  },
+  "importing.release": {
+   "params": [
+    {
+     "name": "file_token",
+     "type": "str",
+     "required": true
+    }
+   ],
+   "progress": false,
+   "mutating": false,
+   "dirties": true,
+   "invalidates": []
+  },
+  "importing.update": {
+   "params": [
+    {
+     "name": "file_token",
+     "type": "str | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "*"
+   ]
+  },
+  "importing.upload": {
+   "params": [
+    {
+     "name": "file_name",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "bytes",
+     "type": "bytes",
+     "required": true
+    }
+   ],
+   "progress": false,
+   "mutating": false,
+   "dirties": true,
+   "invalidates": []
+  },
+  "participants.disableColumn": {
+   "params": [
+    {
+     "name": "field_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "participants.meta",
+    "participants.page",
+    "participants.fields",
+    "participants.terms",
+    "fields.usage",
+    "generate.settings",
+    "generate.manuals",
+    "results.grid",
+    "results.summary"
+   ]
+  },
+  "participants.renameColumn": {
+   "params": [
+    {
+     "name": "field_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "name",
+     "type": "str | None",
+     "required": false
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "participants.meta",
+    "participants.page",
+    "participants.fields",
+    "participants.terms",
+    "fields.usage",
+    "generate.settings",
+    "generate.manuals",
+    "results.grid",
+    "results.summary"
+   ]
+  },
+  "participants.resetTerms": {
+   "params": [
+    {
+     "name": "field_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "participants.terms",
+    "generate.manuals",
+    "results.grid",
+    "results.summary"
+   ]
+  },
+  "participants.setTerm": {
+   "params": [
+    {
+     "name": "field_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "found",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "used",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "participants.terms",
+    "generate.manuals",
+    "results.grid",
+    "results.summary"
+   ]
+  },
+  "participants.tooltip": {
+   "params": [
+    {
+     "name": "row_position",
+     "type": "int",
+     "required": true
+    }
+   ],
+   "progress": false,
+   "mutating": false,
+   "dirties": true,
+   "invalidates": []
+  },
+  "project.close": {
+   "params": [],
+   "progress": false,
+   "mutating": true,
+   "dirties": false,
+   "invalidates": [
+    "*"
+   ]
+  },
+  "project.new": {
+   "params": [],
+   "progress": false,
+   "mutating": true,
+   "dirties": false,
+   "invalidates": [
+    "*"
+   ]
+  },
+  "project.open": {
+   "params": [
+    {
+     "name": "bytes",
+     "type": "bytes",
+     "required": true
+    },
+    {
+     "name": "file_name",
+     "type": "str | None",
+     "required": false
+    },
+    {
+     "name": "dirty",
+     "type": "bool",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": false,
+   "invalidates": [
+    "*"
+   ]
+  },
+  "project.save": {
+   "params": [
+    {
+     "name": "file_name",
+     "type": "str | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": false,
+   "invalidates": [
+    "app.status"
+   ]
+  },
+  "project.snapshot": {
+   "params": [],
+   "progress": false,
+   "mutating": false,
+   "dirties": true,
+   "invalidates": []
+  },
+  "results.delete": {
+   "params": [
+    {
+     "name": "setup_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "allocation_id",
+     "type": "int | None",
+     "required": false
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "results.tree",
+    "export.tree",
+    "generate.settings",
+    "results.grid",
+    "results.summary"
+   ]
+  },
+  "results.moveParticipant": {
+   "params": [
+    {
+     "name": "setup_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "allocation_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "from_group",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "from_row",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "to_group",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "to_row",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "results.grid",
+    "results.summary"
+   ]
+  },
+  "results.rename": {
+   "params": [
+    {
+     "name": "setup_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "name",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "allocation_id",
+     "type": "int | None",
+     "required": false
+    },
+    {
+     "name": "rev",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": true,
+   "invalidates": [
+    "results.tree",
+    "export.tree",
+    "generate.settings",
+    "results.summary"
+   ]
+  },
+  "results.select": {
+   "params": [
+    {
+     "name": "setup_id",
+     "type": "int | None",
+     "required": false
+    },
+    {
+     "name": "allocation_id",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": true,
+   "dirties": false,
+   "invalidates": [
+    "results.tree"
+   ]
+  },
+  "views.fetch": {
+   "params": [
+    {
+     "name": "requests",
+     "type": "list[ViewRequest]",
+     "required": false
+    }
+   ],
+   "progress": false,
+   "mutating": false,
+   "dirties": true,
+   "invalidates": []
+  }
+ },
+ "views": {
+  "app.status": {
+   "params": [],
+   "inline": true
+  },
+  "export.tree": {
+   "params": [],
+   "inline": true
+  },
+  "fields.usage": {
+   "params": [],
+   "inline": true
+  },
+  "generate.manuals": {
+   "params": [],
+   "inline": true
+  },
+  "generate.settings": {
+   "params": [],
+   "inline": true
+  },
+  "import.preview": {
+   "params": [
+    {
+     "name": "file_token",
+     "type": "str",
+     "required": true
+    },
+    {
+     "name": "config",
+     "type": "dict[str, Any]",
+     "required": false
+    },
+    {
+     "name": "row0",
+     "type": "int",
+     "required": false
+    },
+    {
+     "name": "rows",
+     "type": "int",
+     "required": false
+    },
+    {
+     "name": "col0",
+     "type": "int",
+     "required": false
+    },
+    {
+     "name": "cols",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "inline": false
+  },
+  "participants.fields": {
+   "params": [],
+   "inline": true
+  },
+  "participants.meta": {
+   "params": [],
+   "inline": true
+  },
+  "participants.page": {
+   "params": [
+    {
+     "name": "row0",
+     "type": "int",
+     "required": false
+    },
+    {
+     "name": "rows",
+     "type": "int",
+     "required": false
+    },
+    {
+     "name": "col0",
+     "type": "int",
+     "required": false
+    },
+    {
+     "name": "cols",
+     "type": "int | None",
+     "required": false
+    }
+   ],
+   "inline": false
+  },
+  "participants.terms": {
+   "params": [
+    {
+     "name": "field_id",
+     "type": "int",
+     "required": true
+    }
+   ],
+   "inline": true
+  },
+  "results.grid": {
+   "params": [
+    {
+     "name": "setup_id",
+     "type": "int",
+     "required": true
+    },
+    {
+     "name": "allocation_id",
+     "type": "int",
+     "required": true
+    }
+   ],
+   "inline": true
+  },
+  "results.summary": {
+   "params": [
+    {
+     "name": "setup_id",
+     "type": "int",
+     "required": true
+    }
+   ],
+   "inline": true
+  },
+  "results.tree": {
+   "params": [],
+   "inline": true
+  }
+ }
+}

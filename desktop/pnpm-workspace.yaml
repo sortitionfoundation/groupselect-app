@@ -1,0 +1,10 @@
+# Which dependencies may run install scripts.
+# pnpm >= 11 (CI) reads `allowBuilds`; pnpm 10 reads `onlyBuiltDependencies`. Keep both.
+# electron-winstaller (Squirrel.Windows) is pulled in by electron-builder but unused: we build
+# appx/zip/dmg/AppImage/deb. Denying it explicitly is what stops pnpm 11+ from failing the
+# install with ERR_PNPM_IGNORED_BUILDS.
+allowBuilds:
+  electron: true
+  electron-winstaller: false
+onlyBuiltDependencies:
+  - electron

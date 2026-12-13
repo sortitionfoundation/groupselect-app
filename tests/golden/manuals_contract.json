@@ -1,0 +1,68 @@
+{
+ "n_participants": 110,
+ "index_labels_are_1_based": true,
+ "key_range_check": {
+  "-1": "IDs of manually allocated participants must be integers within range of number of participants.",
+  "0": "accepted",
+  "1": "accepted",
+  "109": "accepted",
+  "110": "IDs of manually allocated participants must be integers within range of number of participants."
+ },
+ "interpretation": "keys are 0-based row POSITIONS; key n (== the last index LABEL) is rejected and key 0 (label 1) is accepted",
+ "group_id_out_of_range_error": "Group IDs of manual allocations must be within range of requested group sizes.",
+ "per_algorithm_observed_behaviour": {
+  "Legacy manuals={0: 0}": {
+   "landing_group_index_per_allocation": [
+    [
+     1
+    ],
+    [
+     7
+    ],
+    [
+     9
+    ]
+   ],
+   "requested_groups": [
+    0
+   ]
+  },
+  "Legacy manuals={0: 0, 1: 0}": {
+   "landing_group_index_per_allocation": [
+    [
+     7,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     9,
+     12
+    ]
+   ],
+   "requested_groups": [
+    0,
+    0
+   ]
+  },
+  "DREAM manuals={0: 0}": {
+   "error": "TypeError",
+   "message": "'<' not supported between instances of 'NoneType' and 'int'"
+  },
+  "DREAM manuals={0: 0, 1: 0}": {
+   "error": "TypeError",
+   "message": "'<' not supported between instances of 'NoneType' and 'int'"
+  },
+  "HERMES manuals={0: 0}": {
+   "error": "TypeError",
+   "message": "'<' not supported between instances of 'NoneType' and 'int'"
+  },
+  "HERMES manuals={0: 0, 1: 0}": {
+   "error": "TypeError",
+   "message": "'<' not supported between instances of 'NoneType' and 'int'"
+  }
+ },
+ "label_to_position": "position = index.get_loc(label) = label - 1"
+}

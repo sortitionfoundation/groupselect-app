@@ -1,0 +1,44 @@
+# Packaging for GroupSelect desktop. Run `pnpm dist` (icons first, then electron-builder).
+appId: org.sortitionfoundation.GroupSelect
+productName: GroupSelect
+copyright: Copyright (c) Sortition Foundation
+artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
+directories:
+  output: dist
+  buildResources: build
+
+# The shell itself (asar), plus the built web bundle as a plain resource folder, which
+# main.cjs serves through app://. Build `ts/dist` first (see docs/deployment.md).
+files:
+  - src/**/*
+  - package.json
+extraResources:
+  - from: ../ts/dist
+    to: site
+
+win:
+  target:
+    - { target: appx, arch: [x64] } # Microsoft Store (upload to Partner Center)
+    - { target: zip, arch: [x64] }  # portable, for download from the GitHub release
+# The identity must match "Product identity" in Partner Center, to replace the existing listing.
+appx:
+  applicationId: groupselect2
+  identityName: PhilippVerpoort.GroupSelect
+  publisher: CN=AF1537D8-AEDC-4CBD-A7E8-4B47BA0B3DD6
+  publisherDisplayName: Philipp Verpoort
+  displayName: GroupSelect
+  languages: [en-US]
+  backgroundColor: transparent
+
+mac:
+  category: public.app-category.education
+  target:
+    - { target: dmg, arch: [x64, arm64] }
+  identity: null # unsigned for now: no Apple Developer account yet
+
+linux:
+  category: Education
+  maintainer: Sortition Foundation <pcv@sortitionfoundation.org>
+  target:
+    - AppImage
+    - deb

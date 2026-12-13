@@ -1,0 +1,59 @@
+name: Tests
+
+# Reusable: unit tests and linters for all four rewritten packages.
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Python (pytest, ruff)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: groupselect-app
+      - uses: ./groupselect-app/.github/actions/setup-workspace
+      - name: base-app (python)
+        working-directory: base-app/python
+        run: |
+          uv sync
+          uv run ruff check
+          uv run pytest -q
+      - name: datahandling
+        working-directory: datahandling
+        run: |
+          uv sync
+          uv run ruff check
+          uv run pytest -q
+      - name: groupselect_engine
+        working-directory: groupselect-app/python
+        run: |
+          uv sync
+          uv run ruff check
+          uv run pytest -q
+
+  typescript:
+    name: TypeScript (svelte-check, vitest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: groupselect-app
+      - uses: ./groupselect-app/.github/actions/setup-workspace
+      - name: base-app
+        working-directory: base-app/ts
+        run: |
+          pnpm typecheck
+          pnpm test
+      - name: desktop shell (pure logic and file access; no Electron needed)
+        working-directory: groupselect-app/desktop
+        run: node --test
+      - name: groupselect-app (the app tests drive the real Python engine over stdio)
+        working-directory: groupselect-app/ts
+        run: |
+          (cd ../python && uv sync)
+          pnpm typecheck
+          pnpm test

@@ -1,0 +1,30 @@
+{
+  "name": "groupselect-desktop",
+  "version": "3.0.0",
+  "private": true,
+  "description": "GroupSelect divides the participants of deliberative mini-publics into discussion groups, diversified across the fields you choose. Everything is calculated on your device.",
+  "author": {
+    "name": "Philipp C. Verpoort",
+    "email": "pcv@sortitionfoundation.org"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/sortitionfoundation/groupselect-app",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "icons": "node scripts/make-icons.mjs",
+    "test": "node --test && playwright test -c e2e",
+    "test:unit": "node --test",
+    "test:e2e": "playwright test -c e2e",
+    "dist": "node scripts/make-icons.mjs && electron-builder --publish never"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1",
+    "electron": ">=38",
+    "electron-builder": ">=26",
+    "sharp": ">=0.34"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

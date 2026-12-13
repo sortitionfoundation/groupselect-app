@@ -1,0 +1,40 @@
+{
+ "settings_template": {
+  "n_part_per_group": 8,
+  "n_allocations": 3,
+  "n_attempts": 100,
+  "seed": 0,
+  "algorithm": "HERMES",
+  "pareto_probs": {},
+  "pareto_prob": 0.5,
+  "swap_rounds": 1,
+  "cluster_tables": 2
+ },
+ "ALGORITHM_SETTINGS": {
+  "Legacy": [
+   "n_attempts",
+   "seed"
+  ],
+  "DREAM": [
+   "cluster_tables",
+   "pareto_prob",
+   "seed",
+   "swap_rounds"
+  ],
+  "HERMES": [
+   "cluster_tables",
+   "pareto_probs",
+   "seed",
+   "swap_rounds"
+  ]
+ },
+ "FILE_SEP_OPTIONS": {
+  ",": "Comma (,)",
+  ";": "Semicolon (;)",
+  "\t": "Tab"
+ },
+ "FILE_QUOTE_OPTIONS (labels are swapped in the old code)": {
+  "\"": "Single quote (\")",
+  "'": "Double quote (')"
+ }
+}

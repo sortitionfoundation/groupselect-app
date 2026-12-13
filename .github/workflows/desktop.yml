@@ -1,0 +1,146 @@
+name: Desktop app
+
+# Packages the same static bundle (the `site` artifact) as an Electron app:
+#   Windows  .appx (upload to Microsoft Partner Center) + portable .zip
+#   macOS    .dmg (unsigned, x64 + arm64)
+#   Linux    .AppImage + .deb
+# On a published release the files are attached to it.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - desktop/**
+      - .github/workflows/desktop.yml
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: ./.github/workflows/runtime.yml
+
+  desktop:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # `files` is one glob per line, as upload-artifact expects.
+          - os: windows-latest
+            files: |
+              desktop/dist/*.appx
+              desktop/dist/*.zip
+          - os: macos-latest
+            files: |
+              desktop/dist/*.dmg
+          - os: ubuntu-latest
+            files: |
+              desktop/dist/*.AppImage
+              desktop/dist/*.deb
+    name: desktop (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.8.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: ts/dist
+
+      - name: The tag matches the app version
+        if: github.event_name == 'release'
+        run: |
+          version="v$(node -p "require('./desktop/package.json').version")"
+          if [ "${{ github.event.release.tag_name }}" != "$version" ]; then
+            echo "Release tag ${{ github.event.release.tag_name }} != desktop/package.json version $version" >&2
+            exit 1
+          fi
+
+      - name: Install
+        working-directory: desktop
+        run: |
+          pnpm install --frozen-lockfile
+          # pnpm may skip Electron's download script; run it explicitly (no-op if already done).
+          node node_modules/electron/install.js
+
+      - name: Unit tests
+        working-directory: desktop
+        run: pnpm run test:unit
+
+      - name: Smoke test the Electron app (real window, real Pyodide)
+        working-directory: desktop
+        run: |
+          if [ "$RUNNER_OS" = "Linux" ]; then xvfb-run -a pnpm run test:e2e; else pnpm run test:e2e; fi
+
+      - name: Package
+        working-directory: desktop
+        run: pnpm run dist
+
+      - name: List the packages
+        run: ls -lh desktop/dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ matrix.os }}
+          path: ${{ matrix.files }}
+          if-no-files-found: error
+          retention-days: 14
+
+      # Static checks of the Store package: identity, version, capability, logos, bundle location.
+      - name: Check the Store package (.appx)
+        if: runner.os == 'Windows'
+        working-directory: desktop
+        run: python scripts/check_appx.py
+
+      # The first smoke test runs the shell from source. This one launches the unpacked app that
+      # electron-builder just made, so it must find the bundle in its own resources folder
+      # (asar, extraResources, app.isPackaged): what a user actually runs.
+      - name: Smoke test the packaged app
+        # Unsigned macOS arm64 builds may be refused by the OS until we have an Apple Developer
+        # account; report it without failing the job until then.
+        continue-on-error: ${{ runner.os == 'macOS' }}
+        working-directory: desktop
+        run: |
+          export GS_EXECUTABLE="$(node scripts/find-packaged-app.mjs)"
+          echo "Testing $GS_EXECUTABLE"
+          if [ "$RUNNER_OS" = "Linux" ]; then xvfb-run -a pnpm run test:e2e; else pnpm run test:e2e; fi
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: report-desktop-${{ matrix.os }}
+          path: |
+            desktop/playwright-report
+            desktop/test-results
+          retention-days: 7
+
+  attach:
+    name: Attach to the release
+    if: github.event_name == 'release'
+    needs: desktop
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: desktop-*-latest
+          merge-multiple: true
+          path: packages
+      - name: Upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -lh packages
+          gh release upload "${{ github.event.release.tag_name }}" packages/* --clobber --repo "${{ github.repository }}"

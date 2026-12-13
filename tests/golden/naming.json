@@ -1,0 +1,55 @@
+{
+ "next_unique_name": {
+  "Setup|empty": "Setup 1",
+  "Setup|two": "Setup 3",
+  "Setup|renamed": "Setup 3",
+  "Setup|taken_3": "Setup 4",
+  "Setup|gap": "Setup 5",
+  "Round|empty": "Round 1",
+  "Round|one_custom": "Round 2",
+  "Round|r1_r2": "Round 3",
+  "Round|bump_chain": "Round 5"
+ },
+ "project_next_setup_name": "Setup 3",
+ "setup_next_allocation_name": [
+  "Round 5",
+  "Round 3"
+ ],
+ "fixture_default_allocation_names": [
+  [
+   "Round 1",
+   "Round 2",
+   "Round 3",
+   "Round 4"
+  ],
+  [
+   "Round 1",
+   "Round 2"
+  ]
+ ],
+ "project_next_id_sequence": [
+  9,
+  10,
+  11
+ ],
+ "excel_col_name": {
+  "0": "A",
+  "1": "B",
+  "2": "C",
+  "25": "Z",
+  "26": "AA",
+  "27": "AB",
+  "51": "AZ",
+  "52": "BA",
+  "53": "BB",
+  "701": "ZZ",
+  "702": "AAA",
+  "703": "AAB",
+  "18277": "ZZZ"
+ },
+ "excel_col_name_errors": {
+  "-1": "ValueError",
+  "1.5": "ValueError",
+  "'A'": "ValueError"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "reference_commit": "1123148d6f84a95c70097f117bce3e36cfd826cb",
+ "groupselect_lib_commit": "c9ac5d9185aa3a6ae30040f17aed522958e6b192",
+ "python": "3.11",
+ "versions": {
+  "pandas": "2.3.3",
+  "numpy": "2.4.2",
+  "groupselect": "0.4.0"
+ },
+ "how": "see generate_goldens.py docstring"
+}

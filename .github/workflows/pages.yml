@@ -1,0 +1,68 @@
+name: Deploy web app
+
+# Publishes the static app to GitHub Pages: https://sortitionfoundation.github.io/groupselect-app/
+# Runs when a GitHub release (including a pre-release) is published, or by hand.
+# Needs: Settings -> Pages -> Source = "GitHub Actions", and BOTH `main` (manual runs) and the
+# release tags (`v*`) allowed to deploy to the `github-pages` environment
+# (Settings -> Environments -> github-pages -> Deployment branches and tags).
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The tag matches the app version
+        if: github.event_name == 'release'
+        run: |
+          version="v$(node -p "require('./ts/package.json').version")"
+          if [ "${{ github.event.release.tag_name }}" != "$version" ]; then
+            echo "Release tag ${{ github.event.release.tag_name }} != ts/package.json version $version" >&2
+            exit 1
+          fi
+  tests:
+    uses: ./.github/workflows/tests.yml
+  build:
+    uses: ./.github/workflows/runtime.yml
+  e2e:
+    needs: build
+    uses: ./.github/workflows/e2e.yml
+
+  deploy:
+    needs: [version, tests, e2e]
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: dist
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # The same smoke tests against the real thing: catches what only differs on Pages
+  # (MIME types, compression, headers, the custom domain later).
+  live:
+    needs: deploy
+    uses: ./.github/workflows/e2e.yml
+    with:
+      site-url: https://sortitionfoundation.github.io/groupselect-app/

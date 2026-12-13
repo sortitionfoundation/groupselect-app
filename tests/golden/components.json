@@ -1,0 +1,403 @@
+{
+ "empty": [],
+ "raw_mapped_terminology": [
+  {
+   "sheet": "Raw Data",
+   "shape": [
+    110,
+    9
+   ],
+   "sha256": "cf5be600d3f4f3eddd7472d562a54bdd39ab27130c06ca0d25feea1c928dfa38"
+  },
+  {
+   "sheet": "Mapped Data",
+   "shape": [
+    110,
+    9
+   ],
+   "sha256": "c4a5efba338f888b995fc9019d07d0f054052386db041a8ec690c799c798be06"
+  },
+  {
+   "sheet": "Terminology",
+   "shape": [
+    138,
+    3
+   ],
+   "sha256": "988ec3a8520d44682dcf42fcef96bb21791ee9939df480c0c9304c09675b79cb"
+  }
+ ],
+ "all_results": [
+  {
+   "sheet": "HERMES+Legacy - Summary",
+   "shape": [
+    2,
+    5
+   ],
+   "sha256": "d9576c58054639614c0e77453ed6cd6fa23f39946320d736a666fff317691383"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "8f791b5f000465d8443f87dccde986ad22eb2293321c5b5fa19a03666bf4f44b"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "c5baae351aa47b660d7182465d4a4706067e58db510a4ac529977c8f9e37287f"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 3",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "e658b89a6b7fb4e98f45ef235b49df8e8b6aa422d43c0e3f5cd7aa180ff10d83"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 4",
+   "shape": [
+    12,
+    12
+   ],
+   "sha256": "db88cd3284d29389d26dc9c288909fb403106f29d1ada94280a5760fd04eb8df"
+  },
+  {
+   "sheet": "DREAM - Summary",
+   "shape": [
+    2,
+    3
+   ],
+   "sha256": "a6f1547262cb0a0080c1a04d796c93e139944824fc5bb2b2b1552f184bfb2cea"
+  },
+  {
+   "sheet": "DREAM - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "a5b85ae918b0e3c814577a7bbab998e9a1b8f34ac7125ba1c8c304cb9a9c2701"
+  },
+  {
+   "sheet": "DREAM - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "6769a2803ed818ccdbd2693269b8a56c3c72150f04eb33c7921fbb80ea99b941"
+  }
+ ],
+ "all_results_and_raw": [
+  {
+   "sheet": "Raw Data",
+   "shape": [
+    110,
+    9
+   ],
+   "sha256": "cf5be600d3f4f3eddd7472d562a54bdd39ab27130c06ca0d25feea1c928dfa38"
+  },
+  {
+   "sheet": "HERMES+Legacy - Summary",
+   "shape": [
+    2,
+    5
+   ],
+   "sha256": "d9576c58054639614c0e77453ed6cd6fa23f39946320d736a666fff317691383"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "8f791b5f000465d8443f87dccde986ad22eb2293321c5b5fa19a03666bf4f44b"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "c5baae351aa47b660d7182465d4a4706067e58db510a4ac529977c8f9e37287f"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 3",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "e658b89a6b7fb4e98f45ef235b49df8e8b6aa422d43c0e3f5cd7aa180ff10d83"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 4",
+   "shape": [
+    12,
+    12
+   ],
+   "sha256": "db88cd3284d29389d26dc9c288909fb403106f29d1ada94280a5760fd04eb8df"
+  },
+  {
+   "sheet": "DREAM - Summary",
+   "shape": [
+    2,
+    3
+   ],
+   "sha256": "a6f1547262cb0a0080c1a04d796c93e139944824fc5bb2b2b1552f184bfb2cea"
+  },
+  {
+   "sheet": "DREAM - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "a5b85ae918b0e3c814577a7bbab998e9a1b8f34ac7125ba1c8c304cb9a9c2701"
+  },
+  {
+   "sheet": "DREAM - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "6769a2803ed818ccdbd2693269b8a56c3c72150f04eb33c7921fbb80ea99b941"
+  }
+ ],
+ "setup1_all": [
+  {
+   "sheet": "HERMES+Legacy - Summary",
+   "shape": [
+    2,
+    5
+   ],
+   "sha256": "d9576c58054639614c0e77453ed6cd6fa23f39946320d736a666fff317691383"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "8f791b5f000465d8443f87dccde986ad22eb2293321c5b5fa19a03666bf4f44b"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "c5baae351aa47b660d7182465d4a4706067e58db510a4ac529977c8f9e37287f"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 3",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "e658b89a6b7fb4e98f45ef235b49df8e8b6aa422d43c0e3f5cd7aa180ff10d83"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 4",
+   "shape": [
+    12,
+    12
+   ],
+   "sha256": "db88cd3284d29389d26dc9c288909fb403106f29d1ada94280a5760fd04eb8df"
+  }
+ ],
+ "setup2_summary_only": [
+  {
+   "sheet": "DREAM - Summary",
+   "shape": [
+    2,
+    3
+   ],
+   "sha256": "a6f1547262cb0a0080c1a04d796c93e139944824fc5bb2b2b1552f184bfb2cea"
+  }
+ ],
+ "setup1_two_allocations": [
+  {
+   "sheet": "HERMES+Legacy - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "8f791b5f000465d8443f87dccde986ad22eb2293321c5b5fa19a03666bf4f44b"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 3",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "e658b89a6b7fb4e98f45ef235b49df8e8b6aa422d43c0e3f5cd7aa180ff10d83"
+  }
+ ],
+ "setup1_all_setup2_summary_only": [
+  {
+   "sheet": "HERMES+Legacy - Summary",
+   "shape": [
+    2,
+    5
+   ],
+   "sha256": "d9576c58054639614c0e77453ed6cd6fa23f39946320d736a666fff317691383"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "8f791b5f000465d8443f87dccde986ad22eb2293321c5b5fa19a03666bf4f44b"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "c5baae351aa47b660d7182465d4a4706067e58db510a4ac529977c8f9e37287f"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 3",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "e658b89a6b7fb4e98f45ef235b49df8e8b6aa422d43c0e3f5cd7aa180ff10d83"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 4",
+   "shape": [
+    12,
+    12
+   ],
+   "sha256": "db88cd3284d29389d26dc9c288909fb403106f29d1ada94280a5760fd04eb8df"
+  },
+  {
+   "sheet": "DREAM - Summary",
+   "shape": [
+    2,
+    3
+   ],
+   "sha256": "a6f1547262cb0a0080c1a04d796c93e139944824fc5bb2b2b1552f184bfb2cea"
+  }
+ ],
+ "missing_setup": [],
+ "missing_allocation_in_set": [
+  {
+   "sheet": "HERMES+Legacy - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "c5baae351aa47b660d7182465d4a4706067e58db510a4ac529977c8f9e37287f"
+  }
+ ],
+ "allocation_set_unordered_ids": [
+  {
+   "sheet": "DREAM - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "a5b85ae918b0e3c814577a7bbab998e9a1b8f34ac7125ba1c8c304cb9a9c2701"
+  },
+  {
+   "sheet": "DREAM - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "6769a2803ed818ccdbd2693269b8a56c3c72150f04eb33c7921fbb80ea99b941"
+  }
+ ],
+ "all_results_beats_setups_dict": [
+  {
+   "sheet": "HERMES+Legacy - Summary",
+   "shape": [
+    2,
+    5
+   ],
+   "sha256": "d9576c58054639614c0e77453ed6cd6fa23f39946320d736a666fff317691383"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "8f791b5f000465d8443f87dccde986ad22eb2293321c5b5fa19a03666bf4f44b"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "c5baae351aa47b660d7182465d4a4706067e58db510a4ac529977c8f9e37287f"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 3",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "e658b89a6b7fb4e98f45ef235b49df8e8b6aa422d43c0e3f5cd7aa180ff10d83"
+  },
+  {
+   "sheet": "HERMES+Legacy - Round 4",
+   "shape": [
+    12,
+    12
+   ],
+   "sha256": "db88cd3284d29389d26dc9c288909fb403106f29d1ada94280a5760fd04eb8df"
+  },
+  {
+   "sheet": "DREAM - Summary",
+   "shape": [
+    2,
+    3
+   ],
+   "sha256": "a6f1547262cb0a0080c1a04d796c93e139944824fc5bb2b2b1552f184bfb2cea"
+  },
+  {
+   "sheet": "DREAM - Round 1",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "a5b85ae918b0e3c814577a7bbab998e9a1b8f34ac7125ba1c8c304cb9a9c2701"
+  },
+  {
+   "sheet": "DREAM - Round 2",
+   "shape": [
+    10,
+    15
+   ],
+   "sha256": "6769a2803ed818ccdbd2693269b8a56c3c72150f04eb33c7921fbb80ea99b941"
+  }
+ ],
+ "setup_without_allocations": [],
+ "sheet_names": {
+  "sanitize": {
+   "a:b": "ab",
+   "x/y\\z?*[]": "xyz",
+   "  padded ": "padded",
+   ":::": "Sheet",
+   "": "Sheet",
+   "Setup 1 - Summary": "Setup 1 - Summary"
+  },
+  "unique_sequence": [
+   "Setup 1 - Summary",
+   "Setup 1 - Summary (2)",
+   "Setup 1 - Summary (3)",
+   "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "AAAAAAAAAAAAAAAAAAAAAAAAAAA (2)",
+   "AAAAAAAAAAAAAAAAAAAAAAAAAAA (3)"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "groupselect-web",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GroupSelect web UI: Svelte over the Pyodide-hosted groupselect_engine.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:unit": "vitest run --exclude 'tests/integration/**'",
+    "typecheck": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "runtime": "node scripts/build-runtime.mjs",
+    "runtime:cdn": "node scripts/build-runtime.mjs --cdn"
+  },
+  "dependencies": {
+    "@sf/base-app": "link:../../base-app/ts/packages/base-app"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@testing-library/svelte": "^5.4.2",
+    "@types/node": "^26.6.3",
+    "jsdom": "^26.1.0",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.0.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

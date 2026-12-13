@@ -1,0 +1,6 @@
+{
+  "extends": "../../base-app/ts/tsconfig.base.json",
+  "compilerOptions": { "types": ["node", "svelte", "vite/client"] },
+  "include": ["src", "tests", "vite.config.ts"],
+  "exclude": ["tests/integration/.build"]
+}
